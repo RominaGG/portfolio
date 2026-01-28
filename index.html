@@ -1,0 +1,216 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Romina Gargano</title>
+
+    <link rel="stylesheet" href="css/styles.css" />
+  </head>
+  <body>
+    <div class="falling-container container-flowers">
+      <img
+        src="./assets/img/picture2.png"
+        alt=""
+        class="falling-item flower-img"
+      />
+      <img
+        src="./assets/img/picture2.png"
+        alt=""
+        class="falling-item flower-img"
+      />
+      <img
+        src="./assets/img/picture2.png"
+        alt=""
+        class="falling-item flower-img"
+      />
+      <img
+        src="./assets/img/picture2.png"
+        alt=""
+        class="falling-item flower-img"
+      />
+      <img
+        src="./assets/img/picture2.png"
+        alt=""
+        class="falling-item flower-img"
+      />
+    </div>
+    <div class="falling-container container-binary">
+      <span class="falling-item binary-txt color-one">1</span>
+      <span class="falling-item binary-txt color-zero">0</span>
+      <span class="falling-item binary-txt color-zero">1</span>
+      <span class="falling-item binary-txt color-one">0</span>
+      <span class="falling-item binary-txt color-zero">1</span>
+      <span class="falling-item binary-txt color-one">0</span>
+      <span class="falling-item binary-txt color-one">1</span>
+    </div>
+
+    <header class="header">
+      <div class="controls">
+        <button id="btn-lang">ES</button>
+        
+
+        <button id="btn-theme">🌙</button>
+      </div>
+      <h1 class="name">Romina Gargano</h1>
+
+      <p data-i18n="subtitle-es">Desarrolladora de Software</p>
+      <p data-i18n="subtitle-en" hidden>Software Developer</p>
+    </header>
+
+    
+    <nav class="navbar">
+      <a href="#about" data-i18n="es">Sobre mí</a>
+      <a href="#about" data-i18n="en" hidden>About me</a>
+
+      <a href="#education" data-i18n="es">Educación</a>
+      <a href="#education" data-i18n="en" hidden>Education</a>
+
+      <a href="#projects" data-i18n="es">Proyectos</a>
+      <a href="#projects" data-i18n="en" hidden>Proyects</a>
+
+      <a href="#contact" data-i18n="es">Contacto</a>
+      <a href="#contact" data-i18n="en" hidden>Contact</a>
+    </nav>
+
+    <main>
+      <section id="about" class="section">
+        <h2 data-i18n="es">Sobre mí</h2>
+        <h2 data-i18n="en" hidden>About me</h2>
+
+        <p data-i18n="es">
+          Estudiante de desarrollo de software con interes en sistemas de
+          gestión, análisis de datos y aprendizaje continuo.
+        </p>
+
+        <p data-i18n="en" hidden>
+          Software development student interested in management systems, data
+          analysis and continuous learning.
+        </p>
+      </section>
+
+      <section id="education" class="section">
+        <h2 data-i18n="es">Educación</h2>
+        <h2 data-i18n="en" hidden>Education</h2>
+
+        <ul class="education-list">
+          <li>
+            <strong>Tecnicatura en Desarrollo de Software</strong><br />
+            <span data-i18n="es">En curso - último cuatrimestre</span>
+            <span data-i18n="en" hidden>In progress - final semester</span>
+          </li>
+          <li>
+            <strong>Tecnicatura Universitaria en Ciencia de Datos</strong><br />
+            <span data-i18n="es">UNDEC - en curso</span>
+            <span data-i18n="en" hidden>UNDEC - in progress</span>
+          </li>
+        </ul>
+      </section>
+
+      <section id="projects" class="section">
+
+        <h2 data-i18n="es">Proyectos</h2>
+        <h2 data-i18n="en" hidden>Projects</h2>
+
+        <div class="projects-grid">
+
+          <div class="project-card">
+            <div class="project-image placeholder">
+              <img src="assets\img\cat-svgrepo-com.svg" alt="">
+            </div>
+            <h3>Event Management System</h3>
+            <p data-i18n="es">
+              Sistema de gestión de eventos con backend y frontend.
+            </p>
+            <p data-i18n="en" hidden>
+              Event management system with backend and frontend.
+            </p>
+
+            <div class="project-links">
+              <a href="#" class="project-btn">Demo</a>
+              <a href="#" class="project-btn secondary">GitHub</a>
+            </div>
+          </div>
+
+          <div class="project-card">
+
+            <div class="project-image placeholder"></div>
+
+            <h3>Recomendador de Películas</h3>
+
+            <p data-i18n="es">Proyecto en Python con API y base de datos.</p>
+            <p data-i18n="en" hidden>Python project using API and database</p>
+
+            <div class="project-links">
+              <a href="#" class="project-btn">Demo</a>
+              <a href="#" class="project-btn secondary">GitHub</a>
+            </div>
+          
+        </div>
+
+        <div class="project-card">
+          <div class="project-image placeholder"></div>
+          
+          <h3>Portfolio Website</h3>
+          
+          <p data-i18n="es">Portfolio personal con dark mode e internacionalización</p>
+          <p data-i18n="en" hidden>Personal portfolio with dark mode and i18n</p>
+        
+          <div class="project-links">
+          <a href="#" class="project-btn">Demo</a>
+          <a href="#" class="project-btn secondary">GitHub</a>
+        </div> 
+        </div>
+</div>
+
+      </section>
+
+      <section id="contact" class="section">
+        <h2 data-i18n="es">Contacto</h2>
+        <h2 data-i18n="en" hidden>Contact</h2>
+
+        <p data-i18n="es">
+          ¿Querés que trabajemos juntos o tenés alguna consulta?
+        </p>
+        <p data-i18n="en" hidden>
+          Want to work together or have any questions?
+        </p>
+
+        <div class="contact-cards">
+          <a href="mailto:rominaggargano@gmail.com" class="contact-card">
+            <img src="./assets/img/mail_svg.svg" alt="Email" />
+
+            <span class="contact-label">Email</span>
+            <span class="contact-email">rominaggargano@gmail.com</span>
+          </a>
+
+          <a
+            href="https://github.com/RominaGG"
+            target="_blank"
+            class="contact-card"
+          >
+            <img src="./assets/img/cat-svgrepo-com.svg" alt="GitHub" />
+            <span>GitHub</span>
+          </a>
+          <a
+            href="https://www.linkedin.com/in/r-gargano"
+            target="_blank"
+            class="contact-card"
+          >
+            <img
+              src="./assets/img/user-circle-svgrepo-com.svg"
+              alt="LinkedIn"
+            />
+            <span>LinkedIn</span>
+          </a>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <p>© 2026 - Romina Gargano</p>
+    </footer>
+
+    <script src="js/script.js"></script>
+  </body>
+</html>
